@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Fotos Responsiva</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background-color:#f4f4f4;
+        }
+
+        h1{
+            text-align:center;
+            margin:20px;
+        }
+
+        .galeria{
+            display:grid;
+
+            /* Línea principal del ejercicio */
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+            gap:20px;
+            padding:20px;
+        }
+
+        .item{
+            height:250px;
+            overflow:hidden;
+            border-radius:10px;
+            box-shadow:0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .item img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+            display:block;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Galería de Fotos Responsiva</h1>
+
+    <div class="galeria">
+
+        <div class="item">
+            <img src="fotorandom.jpeg" alt="Foto 1">
+        </div>
+
+        <div class="item">
+            <img src="Gru.jpg" alt="Foto 2">
+        </div>
+
+        <div class="item">
+            <img src="images.jpg" alt="Foto 3">
+        </div>
+
+        <div class="item">
+            <img src="raul.jpg" alt="Foto 4">
+        </div>
+
+    </div>
+
+</body>
+</html>
